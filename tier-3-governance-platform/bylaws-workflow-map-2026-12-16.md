@@ -1,8 +1,8 @@
 # Map of the workflows that certainly have to be made
 
-**Tier 3 research · Governance platform · The workflows to make**
-**Filed:** 2026-12-16 · **Author:** Jodson Graves
-**Base:** NTARI-RAND/bylaws `main` at `8509186`, P1-001 Bootstrap Board v1.0 · NTARI-RAND/Janus `main` at `3b38a5e`, the JFA specification
+**Tier 3 research · Governance platform · The workflows to make**  
+**Filed:** 2026-12-16 · **Author:** Jodson Graves  
+**Base:** NTARI-RAND/bylaws `main` at `8509186`, P1-001 Bootstrap Board v1.0 · NTARI-RAND/Janus `main` at `3b38a5e`, the JFA specification  
 **Companion:** [Undefined workflow steps and conflicts in the bylaws](https://github.com/NTARI-RAND/governance-rand/pull/12) (pull request 12)
 
 ## Summary
@@ -17,7 +17,7 @@ The companion document lists 121 workflows that the bylaws and the JFA specifica
 ## How to read the maps
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart LR
   accTitle: How the boxes and arrows are drawn
   g["On the governance platform"]:::gov
@@ -90,25 +90,25 @@ Where two readings are fair and one of them needs no such workflow, it is not ce
 ## The whole map
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 215, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 260, "padding": 9}}}%%
 flowchart TD
   accTitle: The six areas and how they lead to one another
-  F["<b>F · Markets and orchestrations</b><br/>deployments, trades, witnesses, compute, convenings<br/>8, 52, 53, 55, 65, 69, 100, 101, 105, 106, 107, 108, 109, 112, 113, 115, 116"]:::area
-  A["<b>A · Join and stay a member</b><br/>join, pay dues, lapse, enter the channels<br/>1, 2, 3, 4, 6, 57"]:::area
-  D["<b>D · Change the texts and the code</b><br/>pull requests, amendments, the conformance suite<br/>11, 38, 40, 41, 50, 51, 68a, 78, 88, 89"]:::area
-  C["<b>C · Offices, the Board and the Institute</b><br/>office work, finances, reports, occasional events<br/>9, 17, 21, 29, 31, 32, 36, 37, 76, 77a, 77b, 77c, 81, 82c, 86"]:::area
-  E["<b>E · Ratings, claims and discipline</b><br/>ratings, claims, audits, expulsion<br/>35, 46, 47, 54, 58, 60, 61, 62, 63, 64, 70, 72, 73, 74"]:::area
-  B["<b>B · Vote and decide</b><br/>notice, ballots, delegates, the ceremony, the registry<br/>10, 12, 13, 14, 15, 16, 20, 24, 27, 33, 43"]:::area
-  F -->|"lessons of<br/>convenings"| D
-  B <-->|"votes on amendments;<br/>adopted texts to record"| D
-  A -->|"blocked<br/>votes"| E
+  F["<b>F · Markets and</b><br/><b>orchestrations</b><br/>deployments, trades, witnesses,<br/>compute, convenings<br/>8, 52, 53, 55, 65, 69,<br/>100, 101, 105, 106, 107,<br/>108, 109, 112, 113, 115, 116"]:::area
+  C["<b>C · Offices, the Board</b><br/><b>and the Institute</b><br/>office work, finances,<br/>reports, occasional events<br/>9, 17, 21, 29, 31, 32,<br/>36, 37, 76, 77a, 77b,<br/>77c, 81, 82c, 86"]:::area
+  E["<b>E · Ratings, claims</b><br/><b>and discipline</b><br/>ratings, claims, audits,<br/>expulsion<br/>35, 46, 47, 54, 58,<br/>60, 61, 62, 63, 64,<br/>70, 72, 73, 74"]:::area
+  D["<b>D · Change the texts</b><br/><b>and the code</b><br/>pull requests, amendments,<br/>the conformance suite<br/>11, 38, 40, 41, 50,<br/>51, 68a, 78, 88, 89"]:::area
+  B["<b>B · Vote and decide</b><br/>notice, ballots, delegates,<br/>the ceremony, the registry<br/>10, 12, 13, 14, 15, 16,<br/>20, 24, 27, 33, 43"]:::area
+  A["<b>A · Join and stay a member</b><br/>join, pay dues, lapse,<br/>enter the channels<br/>1, 2, 3, 4, 6, 57"]:::area
   B <-->|"ballots fill offices;<br/>delegates cast votes"| C
   F <-->|"trades to rate;<br/>ratings to trade on"| E
-  A -->|"members in<br/>the channels"| B
+  F -->|"lessons of<br/>convenings"| D
+  B <-->|"votes on expulsion;<br/>results to record"| E
   A -->|"dues"| C
+  A -->|"members in<br/>the channels"| B
+  B <-->|"votes on amendments;<br/>adopted texts to record"| D
+  A -->|"blocked<br/>votes"| E
   A <-->|"witnesses to hire;<br/>a recorded trade"| F
   B <-->|"the seed of the draw;<br/>the switch to credit"| F
-  B <-->|"votes on expulsion;<br/>results to record"| E
   classDef area fill:transparent,stroke:#8a8a8a,stroke-width:2px
 ```
 
@@ -136,7 +136,7 @@ Six workflows, on two maps.
 Operators and orchestrators are asked to join when they set up the software (1). Monthly dues (3) and two independent witnesses (101) are two of the conditions that keep them in. When a condition stops being met, the lapse is recorded (4), and a lapsed member comes back the way it came in.
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map A1. Operators and orchestrators
   accDescr: The tables of this document give every box and every arrow in words.
@@ -168,7 +168,7 @@ flowchart TD
 A prosumer needs one recorded trade before they can join (2). If their operator blocks the governance function, they can use the governance platform directly (57). Every way in leads to the Federation Channels (6).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map A2. Prosumers, and the way into the channels
   accDescr: The tables of this document give every box and every arrow in words.
@@ -213,7 +213,7 @@ Eleven workflows, on one map.
 A member puts a matter before a federation (13), notice goes out (14) and the federation holds its ballot (16). At the quarterly ceremony, each person present has one code on the list of their group (24), and a vote counts only with a code from the latest ceremony (27). Where two or more federations must decide (15), each delegate casts what their federation decided (10). Any decision can be reopened (20). The registry (43) keeps the acts that §9.5 and §18.1 list.
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map B. Vote and decide
   accDescr: The tables of this document give every box and every arrow in words.
@@ -275,7 +275,7 @@ Fifteen workflows, on three maps.
 Each of the five layers has a federation, and each federation fills one office (29): Covenant the President, Governance the Vice President, Substrate the Workspace Administrator, Record the Secretary, and Economy & Information the Treasurer (§8.2 to §8.6). These five delegates are the Board (§7.2). A federation can recall its delegate at any time (21). Two workflows stand apart: the Treasurer's reports (37), and the way that all office work is taken up and logged (17).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map C1. Offices and delegates
   accDescr: The tables of this document give every box and every arrow in words.
@@ -312,7 +312,7 @@ flowchart TD
 The Board acts by written consent (31). The texts give it two acts by name: the governance venue (9) and the conflict-of-interest policy (77c).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map C2. What the Board does
   accDescr: The tables of this document give every box and every arrow in words.
@@ -341,7 +341,7 @@ flowchart TD
 These start only when something happens: global communications fail (32), a delegate has a cost to cover (81), a member asks to see the books (77a), the Institute is to dissolve (76), or the qualified members of a federation assign its letter of relinquishment (82c).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart LR
   accTitle: Map C3. Occasional events
   accDescr: The tables of this document give every box and every arrow in words.
@@ -391,7 +391,7 @@ Ten workflows, on three maps.
 Under Article XVII, both texts change only by a ballot in each federation, on notice (14, 16). For the specification, the reasons must be merged in Governance RAND first, and the conformance suite must pass on the amended text (40). For the bylaws, adopted RAND documentation or the records of §9.5 must call for the change (78). The covenant (LBTAS) is also amended only under Article XVII (§9.8). During bootstrap, a bootstrap act (31) can stand in for that route (§18.3).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart LR
   accTitle: Map D1. Amendments
   accDescr: The tables of this document give every box and every arrow in words.
@@ -427,7 +427,7 @@ One arrow is left out on purpose. §17.1 lets the records of §9.5 call for an a
 A RAND pull request (11) can lead to an amendment, to a guideline of the Treasurer (38) or to a change in the pattern of the governance platform (89). Prosumer tools (68a) stand apart.
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map D2. Research, guidelines and the platform
   accDescr: The tables of this document give every box and every arrow in words.
@@ -456,7 +456,7 @@ flowchart TD
 The conformance suite is the set of tests that checks the JFA specification against itself (§1.7, §9.13). Anyone can run it (88). A failure goes on record, for example as an open question (41), and stays before the Governance Federation (51) until the suite is repaired (50) or the specification is amended (40).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map D3. The conformance suite and the open questions
   accDescr: The tables of this document give every box and every arrow in words.
@@ -503,7 +503,7 @@ Fourteen workflows, on three maps.
 After an exchange, both parties rate each other (46). Ratings can lead a seller to ask for escrow (trust) or to accept credit (faith). A claim (61) goes where §10.10 sends it: for example, to the operator (54), to the witnesses (64) or to the Record Federation (16).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map E1. Ratings and claims
   accDescr: The tables of this document give every box and every arrow in words.
@@ -546,7 +546,7 @@ Some claims have no arrow, because §10.10 names no body for them: it says "the 
 A reported copyleft violation (60) or a challenged switch to credit (69) leads to an audit (72). The office of the Secretary investigates captured votes (35). Both an audit and an investigation can end in a referral for expulsion (73). Prosumers and orchestrators can report an operator that breaks the credit gate (70).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map E2. Reports and audits
   accDescr: The tables of this document give every box and every arrow in words.
@@ -576,7 +576,7 @@ flowchart TD
 Anyone with evidence of a violation can refer a party (73). The Governance Federation decides. An expelled member can petition the Covenant Federation to come back (74).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map E3. Expulsion and readmission
   accDescr: The tables of this document give every box and every arrow in words.
@@ -632,7 +632,7 @@ Seventeen workflows, on four maps.
 Device owners put spare capacity on offer (112) at their own price (115). Operators and orchestrators buy storage and processing there, or provide their own (113). Users sign up as witnesses (100), each operator and orchestrator hires two of them at random (101), and only witnesses attest delivery (65).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map F1. Compute and witnesses
   accDescr: The tables of this document give every box and every arrow in words.
@@ -673,7 +673,7 @@ flowchart TD
 Every deployment starts in escrow (105), under rules that the platform publishes (106). It can move on to credit only when the operator has built the capacity, the local authorizations (or a finding that none is required) are published, and the prosumers have ratified the decision in a vote held for thirty days. Notice follows that vote, and the switch can take effect at least thirty days after the notice (69).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart LR
   accTitle: Map F2. Deployments
   accDescr: The tables of this document give every box and every arrow in words.
@@ -709,7 +709,7 @@ flowchart LR
 A trade runs in escrow (107), on credit (108) or between two communities (109). Every kind needs attested delivery, leads to ratings, and counts as the recorded trade that lets a prosumer into governance.
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map F3. Trades
   accDescr: The tables of this document give every box and every arrow in words.
@@ -739,7 +739,7 @@ flowchart TD
 Recorded trades prove the streams that an orchestrator combines (116). Operators may join or leave (52), the orchestrator convenes them (53), and each convening keeps its record (8) and publishes its lessons (11).
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
+%%{init: {"elk": {"lineHops": false}, "flowchart": {"nodeSpacing": 24, "rankSpacing": 40, "wrappingWidth": 160, "padding": 9}}}%%
 flowchart TD
   accTitle: Map F4. Orchestrations and convenings
   accDescr: The tables of this document give every box and every arrow in words.
@@ -1045,6 +1045,7 @@ Claude (Anthropic) did this research and drafted this document at the author's d
 - **How the arrows were found:** four readers traced 159 possible arrows from the texts, and two others tried to overturn each one. Twenty-three fell. The drafting tool then re-read both texts, took out eight more and added thirteen. A later check took out one more.
 - **How the finished document was checked:** readers who had not seen the work tested it against both texts in three rounds, and others tried to overturn each point that they raised. The rounds raised 94, 28 and 16 points, of which 13, 3 and 9 fell. The drafting tool checked the rest against the texts and corrected what held. In the last round, one reader tried to knock each of the 73 workflows off the map, and another tried to put each left-off row on it. No row moved.
 - **Checks by script:** every quoted passage was found in its section, every section number exists, every workflow and every arrow is drawn, and every count here is computed from the same data as the tables and the diagrams.
+- **The drawings:** every diagram was tested in GitHub's own renderer, in the light and the dark theme. Line hops are turned off in each one, because GitHub draws a dotted arrow as a solid one where it hops over another arrow. Keep that setting when you edit a diagram.
 - **Nothing published while drafting:** the work was done on a local copy. Nothing was posted, and no text was changed.
 - **Privacy:** this document uses no personal data and names no person but its author.
 - **Limits:** the readers are AI models of one family, so they can share blind spots. "Certain" is a reading of the texts. It is not a ruling or legal advice, and counsel has not read it. The Slack workflows that stand in for the platform today may already do some of this work; they were not checked. The bylaws can still change, and the map would change with them.
